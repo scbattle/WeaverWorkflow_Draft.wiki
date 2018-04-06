@@ -43,25 +43,25 @@ a. Do not check NPass, Flip or Sub and no GC (GarbageCollection)
 * Bin Image Bin X to  1  x  Bin Y to 100 (Do not Display) 
 a. From: LoadTiff3D
 * Auto Sub Slope (Do not Display)
-From: BinImage
+a. From: BinImage
 * Subtract Top Average 2 (Do not Display)
-From: AutoSubSlope
+a. From: AutoSubSlope
 * (1st) Image Smooth (Display) Set X to 1 x  Set Y to 3
-From: SubtractTopAvg2
-First time we smooth the image (two more smooths in plugin will be required later)
-Track Depth 2 (Display while using. Then turn off display and run again so lines disappear when using Manual Tracking) 
-From: (1st)ImageSmooth
-Determine left start using coordinates in View
-Right Margin 20
-Minimum spacing 15-20
-Groove Shift in Track Depth 2-- set it at 0 and then you can attempt to shift if needed
-TrackManual2 (Display) 
-From: TrackDepth2
-A window will appear asking if you want to use Saved track. First time you run TrackManual2 it will just run. Second or next time you run the TrackManual2 it will ask “Do you want to use the saved manual track?”
-If you choose Yes, past saved manual tracking from a .trk file will load into the image. 
-If you choose No, it will delete past trk files and you will start manually tracking from the beginning
-Use instructions on moving, creating, deleting and adding points in the plugin.
-If points are overlapping then either delete or space points further apart. If you do not, it could produce a flat line area in the .wav file
+a. From: SubtractTopAvg2
+b. First time we smooth the image (two more smooths in plugin will be required later)
+* Track Depth 2 (Display while using. Then turn off display and run again so lines disappear when using Manual Tracking) 
+a. From: (1st)ImageSmooth
+b. Determine left start using coordinates in View
+c. Right Margin 20
+d. Minimum spacing 15-20
+e. Groove Shift in Track Depth 2-- set it at 0 and then you can attempt to shift if needed
+* TrackManual2 (Display) 
+a. From: TrackDepth2
+b. A window will appear asking if you want to use Saved track. First time you run TrackManual2 it will just run. Second or next time you run the TrackManual2 it will ask “Do you want to use the saved manual track?”
+i. If you choose Yes, past saved manual tracking from a .trk file will load into the image. 
+ii.If you choose No, it will delete past trk files and you will start manually tracking from the beginning
+c. Use instructions on moving, creating, deleting and adding points in the plugin.
+d. If points are overlapping then either delete or space points further apart. If you do not, it could produce a flat line area in the .wav file
 (2nd)Image Smooth (no GC) (Do not Display) 
 From: LoadTiff3D
 Second time we smooth the image (one more smooth in plugin will be required next)
